@@ -2,7 +2,7 @@
 
 Dining Buddy finds places to eat and drink in Toronto and the Greater Toronto Area, including Mississauga, Brampton, Markham, Richmond Hill, Vaughan and Oakville. Tell Claude where, when and who's coming, in your own words.
 
-This plugin adds the Dining Buddy connector and a skill that shows Claude how to search it well: what to ask you first, how to search for your group, and what to tell you when something isn't confirmed.
+This plugin adds the Dining Buddy connector and a skill that shows Claude how to search it well: what to ask you first, how to search for your group, and how to show the picks.
 
 ## Things you can ask
 
