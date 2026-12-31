@@ -20,7 +20,7 @@ You can search by neighbourhood or city, cuisine or dish, price level, group siz
 2. Connect Dining Buddy when Claude asks, and sign in with Google or Apple. If you're new, signing in creates your free account.
 3. Ask Claude where to eat.
 
-If you've already added the Dining Buddy connector, the plugin uses the same address. For help, see <https://diningbuddy.ca/connect/help> or email <contact@diningbuddy.ca>.
+If you've already added the Dining Buddy connector, the plugin uses the same address. For help, see our [help page](https://diningbuddy.ca/connect/help) or email [contact@diningbuddy.ca](mailto:contact@diningbuddy.ca).
 
 ## What's inside
 
