@@ -33,7 +33,7 @@ The plugin has no scripts or hooks, and it installs nothing else on your compute
 
 When you ask for a place to eat, Claude sends Dining Buddy the details of that search, such as the area, cuisine, group size, time, dietary needs and allergies, and anything you want to avoid. It can add one sentence on what you're looking for. We send that sentence to OpenAI, without your name or account ID, to decide which matching places come first, and we don't save it. The rest of your conversation isn't sent.
 
-We save a record of each search with your account for 12 months. For dietary needs and allergies, the record says that some were sent, not which ones. You can delete saved searches or disconnect Claude on your account page. Card photos load from Google. The [privacy policy](https://diningbuddy.ca/privacy) has the full details.
+We save a record of each search with your account for 12 months. For dietary needs and allergies, the record says that some were sent, not which ones. You can delete saved searches or disconnect Claude on your account page. Cards can show photos from Dining Buddy or Google, or an illustration from Dining Buddy. The [privacy policy](https://diningbuddy.ca/privacy) has the full details.
 
 ## Allergies
 
